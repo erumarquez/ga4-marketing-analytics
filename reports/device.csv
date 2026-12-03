@@ -1,0 +1,4 @@
+device,sessions,sessions_purchase,revenue_valid,sessions_rev_period,conversion_rate,ci_low,ci_high,revenue_per_session,sessions_share,revenue_share
+desktop,208942,2749,207877.0,195875,0.01316,0.01268,0.01365,1.06127,0.58019,0.57741
+mobile,143185,1995,145555.0,134315,0.01393,0.01334,0.01455,1.08368,0.39759,0.4043
+tablet,8002,104,6582.0,7503,0.013,0.01074,0.01572,0.87725,0.02222,0.01828

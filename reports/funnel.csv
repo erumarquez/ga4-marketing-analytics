@@ -1,0 +1,7 @@
+step,sessions_in_step,pct_of_sessions,pct_of_previous
+1. Session,271105,1.0,
+2. View item,55498,0.2047,0.2047
+3. Add to cart,14576,0.0538,0.2626
+4. Begin checkout,7432,0.0274,0.5099
+5. Add payment info,4951,0.0183,0.6662
+6. Purchase,3625,0.0134,0.7322
