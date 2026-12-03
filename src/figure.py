@@ -15,7 +15,8 @@ for y, (r, m) in enumerate(zip(d.itertuples(), muted)):
     ax.scatter(r.conversion_rate * 100, y, s=64, color=color, zorder=3, edgecolor="white", linewidth=1.5)
     ax.text(r.ci_high * 100 + 0.25, y, f"{r.conversion_rate:.1%}  ({r.sessions:,} sessions)", va="center", fontsize=9, color="#52514e")
 ax.set_yticks(range(len(d)), d.channel)
-ax.set_xlim(0, 21)
+ax.set_xlim(0, 22)
+ax.set_xticks(range(0, 21, 5))
 ax.xaxis.set_major_formatter("{x:.0f}%")
 ax.set_title("Email and true referrals convert best, but email volume is tiny", loc="left", fontsize=12, fontweight="bold", pad=24)
 ax.text(0, 1.03, "Purchase conversion rate per session, 95% CI. Gray = not an acquisition channel or not identifiable",
