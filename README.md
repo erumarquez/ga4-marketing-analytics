@@ -5,6 +5,10 @@ GA4 export in BigQuery (360,129 sessions, Nov 1 2020 – Jan 31 2021).
 
 **Stack:** BigQuery SQL (nested GA4 events) · Python (pandas) · Tableau Public
 
+**[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/erika.marquez8326/viz/GA4MarketingAnalytics_17964413196180/GA4Dashboard)**
+
+[![GA4 dashboard](reports/figures/dashboard.png)](https://public.tableau.com/app/profile/erika.marquez8326/viz/GA4MarketingAnalytics_17964413196180/GA4Dashboard)
+
 ## Key findings
 
 1. **A third of revenue is credited to the store's own domain.** Sessions with source `*.googlemerchandisestore.com` are
@@ -18,8 +22,6 @@ GA4 export in BigQuery (360,129 sessions, Nov 1 2020 – Jan 31 2021).
 6. **The biggest losses are early in the funnel:** only 20% of sessions view a product, and 26% as many add to cart.
    Once payment info is added, 73% as many purchase.
 7. **Few users come back:** four weeks after first being seen, 1.7% of referral users are active, 0.9% of organic and 0.5% of paid.
-
-![Conversion by channel](reports/figures/channel_conversion.png)
 
 ## Data quality issues found
 
@@ -43,7 +45,7 @@ GA4 export in BigQuery (360,129 sessions, Nov 1 2020 – Jan 31 2021).
 
 1. Run the queries in `sql/` in the BigQuery sandbox (steps in `BIGQUERY_PASOS.md`) and save the CSVs to `data/raw/`.
 2. `pip install -r requirements.txt && python src/build.py && python src/figure.py`
-3. Build the dashboard following `tableau/GUIA_TABLERO.md`.
+3. Build the dashboard following `tableau/GUIA_TABLERO.md`, or open the [published version](https://public.tableau.com/app/profile/erika.marquez8326/viz/GA4MarketingAnalytics_17964413196180/GA4Dashboard).
 
 Data: `bigquery-public-data.ga4_obfuscated_sample_ecommerce`, published by Google.
 
